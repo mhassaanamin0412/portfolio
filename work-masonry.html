@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from https://html.vecurosoft.com/obry/obry-demo/work-masonry.html by HTTrack Website Copier/3.x [XR&CO], Tue, 22 Sep 2026 15:18:28 GMT -->
+
+<head>
+  <!-- Basic Meta Tags -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Muhammad Hassaan Amin is a frontend developer and AI workflow specialist, building modern web interfaces and n8n-powered automations. Personal portfolio showcasing SaaS products, UI projects, and automation work." />
+
+  <meta name="keywords"
+    content="Muhammad Hassaan Amin, frontend developer, AI workflow specialist, n8n automation, React developer, SaaS developer, personal portfolio" />
+
+  <!-- Title -->
+  <title>Muhammad Hassaan Amin - Personal Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/images/favicon.png" type="image/x-icon" />
+
+  <!-- CSS Files -->
+  <!-- plugins Stylesheet -->
+  <link rel="stylesheet" href="assets/css/plugins.css" />
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <!--================= Preloader =================-->
+  <div class="preloader">
+    <button class="btn-primary preloaderCls">
+      <span class="btn-wrapper">
+        Cancel Preloader
+        <span>
+          <i class="fa-sharp fa-solid fa-arrow-up-right"></i>
+          <i class="fa-sharp fa-solid fa-arrow-up-right"></i>
+          <i class="fa-sharp fa-solid fa-arrow-up-right"></i>
+        </span>
+      </span>
+    </button>
+    <div class="preloader-inner">
+      <img src="assets/images/prelogo.png" alt="logo" />
+      <span class="loader"></span>
+    </div>
+  </div>
+
+  <!--================= Header ================= -->
+  <div id="navbars" class="header-sticky navbars">
+    <div class="container header-container">
+      <div class="row justify-content-between align-items-center">
+        <div class="col-xl-9 col-lg-auto d-none d-lg-flex justify-center align-items-center">
+          <button class="vs-menu-toggle d-inline-block d-lg-none">
+            <i class="fal fa-bars"></i>
+          </button>
+          <div class="logo d-none d-lg-block">
+            <a href="index.html"><img src="assets/images/logo2.png" style="width: 100px; height: 100px;"
+                alt="Dreamerz Edit'z" class="logo" /></a>
+          </div>
+          <nav class="main-menu d-none d-lg-block">
+            <ul>
+              <li class="menu-item-has-children">
+                <a href="index.html">
+                  Home
+                  <svg xmlns="http://www.w3.org/2000/svg" width="43" height="10" viewBox="0 0 43 10" fill="none">
+                    <path d="M1.625 7.99988C7.71196 3.99988 24.2337 -1.60013 41.625 7.99988" stroke="currentColor"
+                      stroke-width="4" />
+                  </svg>
+                </a>
+
+              </li>
+              <li>
+                <a href="about.html">About
+                  <svg xmlns="http://www.w3.org/2000/svg" width="43" height="10" viewBox="0 0 43 10" fill="none">
+                    <path d="M1.625 7.99988C7.71196 3.99988 24.2337 -1.60013 41.625 7.99988" stroke="currentColor"
+                      stroke-width="4" />
+                  </svg></a>
+              </li>
+              <li class="menu-item-has-children mega-menu-wrap active">
+                <a href="javascript:void(0)">
+                  Pages
+                  <svg xmlns="http://www.w3.org/2000/svg" width="43" height="10" viewBox="0 0 43 10" fill="none">
+                    <path d="M1.625 7.99988C7.71196 3.99988 24.2337 -1.60013 41.625 7.99988" stroke="currentColor"
+                      stroke-width="4" />
+                  </svg>
+                </a>
+                <ul class="mega-menu">
+                  <li>
+                    <a href="javascript:void(0)" class="page-title">Page List 1</a>
+                    <ul>
+                      <li><a href="index.html">Home 1</a></li>
+                      <li><a href="about.html">About</a></li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)" class="page-title">Page List 2</a>
+                    <ul>
+                      <li><a href="service.html">Service</a></li>
+                      <li>
+                        <a href="service-details.html">Service Details</a>
+                      </li>
+                      <li><a href="blog.html">Blog</a></li>
+                      <li><a href="blog-details.html">Blog Details</a></li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)" class="page-title">Page List 3</a>
+                    <ul>
+                      <li><a href="work.html">Work</a></li>
+                      <li><a href="work-masonry.html">Work Masonry</a></li>
+                      <li><a href="work-details.html">Work Details</a></li>
+                      <li><a href="team-details.html">Team Details</a></li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)" class="page-title">Page List 4</a>
+                    <ul>
+                      <li>
+                        <a href="404.html">404 Error</a>
+                      </li>
+                      <li>
+                        <a href="contact.html">Contact Us </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li class="menu-item-has-children">
+                <a href="javascript:void(0)">blog
+                  <svg xmlns="http://www.w3.org/2000/svg" width="43" height="10" viewBox="0 0 43 10" fill="none">
+                    <path d="M1.625 7.99988C7.71196 3.99988 24.2337 -1.60013 41.625 7.99988" stroke="currentColor"
+                      stroke-width="4" />
+                  </svg>
+                </a>
+                <ul class="sub-menu">
+                  <li><a href="blog.html">blog</a></li>
+                  <li><a href="blog-details.html">Blog Details</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="contact.html">Contact
+                  <svg xmlns="http://www.w3.org/2000/svg" width="43" height="10" viewBox="0 0 43 10" fill="none">
+                    <path d="M1.625 7.99988C7.71196 3.99988 24.2337 -1.60013 41.625 7.99988" stroke="currentColor"
+                      stroke-width="4" />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <div class="col-xl-3 col-lg-auto">
+          <div class="moblide-header">
+            <button class="vs-menu-toggle d-inline-block d-lg-none">
+              <i class="fal fa-bars"></i>
+            </button>
+            <div class="logo d-flex align-items-center d-lg-none">
+              <a href="index.html"><img src="assets/images/logo.png" alt="Muhammad Hassaan Amin" class="logo" /></a>
+            </div>
+            <div class="header-right">
+              <div class="divider d-none d-lg-block">
+                <svg xmlns="http://www.w3.org/2000/svg" width="7" height="33" viewBox="0 0 7 33" fill="none">
+                  <circle cx="3.625" cy="16" r="3" fill="#E2C55D" />
+                  <rect x="2.625" width="2" height="33" fill="#E2C55D" />
+                </svg>
+              </div>
+              <a href="contact.html" class="btn-primary d-none d-lg-block">
+                <div class="btn-wrapper">
+                  Let's talk
+                  <span>
+                    <i class="fa-sharp fa-solid fa-arrow-up-right"></i>
+                    <i class="fa-sharp fa-solid fa-arrow-up-right"></i>
+                    <i class="fa-sharp fa-solid fa-arrow-up-right"></i>
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--================= Mobile Menu ================= -->
+  <div class="vs-menu-wrapper">
+    <div class="vs-menu-area text-center">
+      <div class="mobile-logo">
+        <a href="index.html"><img src="assets/images/logo.png" alt="Muhammad Hassaan Amin" class="logo" /></a>
+        <button class="vs-menu-toggle"><i class="fal fa-times"></i></button>
+      </div>
+      <div class="vs-mobile-menu">
+        <ul>
+          <li class="menu-item-has-children">
+            <a href="javascript:void(0)">Home</a>
+            <ul class="sub-menu">
+              <li><a href="index.html">Home 1</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="about.html">About</a>
+          </li>
+          <li class="menu-item-has-children mega-menu-wrap">
+            <a href="javascript:void(0)">Pages</a>
+            <ul class="mega-menu">
+              <li>
+                <a href="javascript:void(0)">Page List 1</a>
+                <ul>
+                  <li><a href="index.html">Home 1</a></li>
+                  <li><a href="about.html">About</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="javascript:void(0)">Page List 2</a>
+                <ul>
+                  <li><a href="service.html">Service</a></li>
+                  <li><a href="service-details.html">Service Details</a></li>
+                  <li><a href="blog.html">Blog</a></li>
+                  <li><a href="blog-details.html">Blog Details</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="javascript:void(0)">Page List 3</a>
+                <ul>
+                  <li><a href="work.html">Work</a></li>
+                  <li><a href="work-masonry.html">Work Masonry</a></li>
+                  <li><a href="work-details.html">Work Details</a></li>
+                  <li><a href="team-details.html">Team Details</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="javascript:void(0)">Page List 4</a>
+                <ul>
+                  <li><a href="404.html">404 Error</a></li>
+                  <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li class="menu-item-has-children">
+            <a href="javascript:void(0)">Blog</a>
+            <ul class="sub-menu">
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="blog-details.html">Blog Details</a></li>
+            </ul>
+          </li>
+          <li class="menu-item-has-children">
+            <a href="javascript:void(0)">Service</a>
+            <ul class="sub-menu">
+              <li><a href="service.html">Service</a></li>
+              <li><a href="service-details.html">Service Details</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ================= Breadcrumb Section Start ================= -->
+    <section class="breadcrumb section position-relative overflow-hidden"
+      data-bg-src="assets/images/breadcrumb/breadcrumb-bg-1.png">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 fade-anim" data-delay="1.3">
+            <div class="breadcrumb-content text-center">
+              <h1 class="breadcrumb-title">Masonry Portfolio</h1>
+              <nav aria-label="breadcrumb" class="breadcrumb-nav">
+                <ol class="breadcrumb justify-content-center">
+                  <li class="breadcrumb-item">
+                    <a href="index.html">HOME</a>
+                  </li>
+                  <li class="breadcrumb-separator mx-2">//</li>
+                  <li class="breadcrumb-item active" aria-current="page">
+                    WORKS
+                  </li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= Breadcrumb Section End ================= -->
+
+    <!-- ================= Work Masonry Section Start ================= -->
+    <section class="work-masonry section bg-color-body section-padding-top-bottom">
+      <div class="container">
+        <div class="row g-4 fade-anim">
+          <div class="col-12">
+            <div class="work-masonry__filter masonry-active row-padding-bottom">
+              <button class="vs-btn active" data-filter="*">Show All</button>
+              <button class="vs-btn" data-filter=".art">Art</button>
+              <button class="vs-btn" data-filter=".branding">Branding</button>
+              <button class="vs-btn" data-filter=".design">Design</button>
+              <button class="vs-btn" data-filter=".marketing">
+                Marketing
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 filter-active work-masonry__items fade-anim">
+          <div class="col-md-6 col-lg-4 masonry-item art design marketing">
+            <div class="portfolio-box">
+              <img src="assets/images/work/work-masonry-1-1.png" alt="portfolio-thumb" class="w-100" />
+              <div class="icon-box">
+                <a href="assets/images/work/work-masonry-1-1.png" title="Masonry Gallery">
+                  <span class="icon-wrapper">
+                    <i class="fa-solid fa-eye"></i>
+                  </span>
+                </a>
+              </div>
+              <div class="content">wedding</div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 masonry-item branding marketing">
+            <div class="portfolio-box">
+              <img src="assets/images/work/work-masonry-1-2.png" alt="portfolio-thumb" class="w-100" />
+              <div class="icon-box">
+                <a href="assets/images/work/work-masonry-1-2.png" title="Masonry Gallery">
+                  <span class="icon-wrapper">
+                    <i class="fa-solid fa-eye"></i>
+                  </span>
+                </a>
+              </div>
+              <div class="content">wedding</div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 masonry-item art branding">
+            <div class="portfolio-box">
+              <img src="assets/images/work/work-masonry-1-3.png" alt="portfolio-thumb" class="w-100" />
+              <div class="icon-box">
+                <a href="assets/images/work/work-masonry-1-3.png" title="Masonry Gallery">
+                  <span class="icon-wrapper">
+                    <i class="fa-solid fa-eye"></i>
+                  </span>
+                </a>
+              </div>
+              <div class="content">wedding</div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 masonry-item design">
+            <div class="portfolio-box">
+              <img src="assets/images/work/work-masonry-1-4.png" alt="portfolio-thumb" class="w-100" />
+              <div class="icon-box">
+                <a href="assets/images/work/work-masonry-1-4.png" title="Masonry Gallery">
+                  <span class="icon-wrapper">
+                    <i class="fa-solid fa-eye"></i>
+                  </span>
+                </a>
+              </div>
+              <div class="content">wedding</div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 masonry-item art design">
+            <div class="portfolio-box">
+              <img src="assets/images/work/work-masonry-1-6.png" alt="portfolio-thumb" class="w-100" />
+              <div class="icon-box">
+                <a href="assets/images/work/work-masonry-1-6.png" title="Masonry Gallery">
+                  <span class="icon-wrapper">
+                    <i class="fa-solid fa-eye"></i>
+                  </span>
+                </a>
+              </div>
+              <div class="content">wedding</div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 masonry-item branding marketing">
+            <div class="portfolio-box">
+              <img src="assets/images/work/work-masonry-1-5.png" alt="portfolio-thumb" class="w-100" />
+              <div class="icon-box">
+                <a href="assets/images/work/work-masonry-1-5.png" title="Masonry Gallery">
+                  <span class="icon-wrapper">
+                    <i class="fa-solid fa-eye"></i>
+                  </span>
+                </a>
+              </div>
+              <div class="content">wedding</div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 masonry-item art design">
+            <div class="portfolio-box">
+              <img src="assets/images/work/work-masonry-1-7.png" alt="portfolio-thumb" class="w-100" />
+              <div class="icon-box">
+                <a href="assets/images/work/work-masonry-1-7.png" title="Masonry Gallery">
+                  <span class="icon-wrapper">
+                    <i class="fa-solid fa-eye"></i>
+                  </span>
+                </a>
+              </div>
+              <div class="content">wedding</div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 masonry-item branding marketing art">
+            <div class="portfolio-box">
+              <img src="assets/images/work/work-masonry-1-8.png" alt="portfolio-thumb" class="w-100" />
+              <div class="icon-box">
+                <a href="assets/images/work/work-masonry-1-8.png" title="Masonry Gallery">
+                  <span class="icon-wrapper">
+                    <i class="fa-solid fa-eye"></i>
+                  </span>
+                </a>
+              </div>
+              <div class="content">wedding</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= Work Main Section End ================= -->
+  </main>
+
+  <footer class="footer common section">
+    <div class="footer__top common"></div>
+    <div class="footer__center common row-padding-top-bottom">
+      <div class="container">
+        <div class="row gy-5">
+          <div class="col-md-6 col-lg-4 fade-anim" data-delay="0.30">
+            <div class="footer-info">
+              <a href="index.html" class="footer-logo"
+                style="display: flex; align-items: center; justify-content: center;">
+                <img src="assets/images/prelogo.png" style="width: 150px; height: 150px;" alt="logo" />
+                <!-- <h4 class="logo-text" style="margin-bottom: 10px; font-size: 20px;">Dreamerz Edit'z -->
+                <!-- </h4> -->
+
+              </a>
+              <p>
+                Frontend developer & AI automation specialist, building
+                fast, functional digital products from Gujranwala,
+                Pakistan.
+              </p>
+              <div class="contact-info">
+                <div class="contact-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="41" height="42" viewBox="0 0 41 42" fill="none">
+                    <path
+                      d="M28.9607 26.5132C28.2759 25.5779 27.2508 24.9494 26.1066 24.7632C25.5394 24.6709 24.9595 24.6934 24.4013 24.8294C23.843 24.9654 23.3177 25.2121 22.8566 25.5549L20.0649 27.6382C17.1246 24.9164 14.7649 21.6284 13.1274 17.9716L15.9191 15.8882C16.8511 15.1977 17.4741 14.1682 17.6535 13.0221C17.8328 11.8761 17.554 10.7055 16.8774 9.76324L13.5649 5.28407C13.236 4.81086 12.8126 4.41101 12.3213 4.10979C11.83 3.80858 11.2816 3.61254 10.7107 3.53407C10.145 3.43999 9.56613 3.4597 9.00808 3.59206C8.45003 3.72442 7.92399 3.96676 7.46074 4.3049L3.43991 7.22157C2.35909 8.00645 1.51914 9.07777 1.01482 10.3146C0.510495 11.5515 0.361881 12.9047 0.585741 14.2216C1.52833 19.8124 3.75315 25.1088 7.08575 29.6957C10.4184 34.2825 14.7681 38.0351 19.7941 40.6591C20.9792 41.2754 22.3127 41.5493 23.6449 41.4499C24.977 41.3506 26.2551 40.8819 27.3357 40.0966L31.3357 37.1799C32.2506 36.5013 32.8648 35.4926 33.0477 34.3683C33.2305 33.2439 32.9676 32.0926 32.3149 31.1591L28.9607 26.5132Z"
+                      fill="currentColor" />
+                  </svg>
+                </div>
+                <div class="contact">
+                  <a href="mailto:m.hassaan.amin.0412@gmail.com">m.hass...@gmail.com</a>
+                  <span class="open-time">email anytime</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-5 fade-anim" data-delay="0.45">
+            <div class="footer-widgets links">
+              <h5 class="widgets-title text-white-color text-capitalize">
+                Useful Links
+              </h5>
+              <div class="row gx-xl-2 g-2">
+                <div class="col-md-6">
+                  <div class="footer-links">
+                    <ul>
+                      <li>
+                        <a href="contact.html">
+                          <i class="fa-solid fa-angles-right"></i>
+                          Help Center
+                        </a>
+                      </li>
+                      <li>
+                        <a href="about.html">
+                          <i class="fa-solid fa-angles-right"></i>
+                          About Me
+                        </a>
+                      </li>
+                      <li>
+                        <a href="contact.html">
+                          <i class="fa-solid fa-angles-right"></i>
+                          Contact Me
+                        </a>
+                      </li>
+                      <li>
+                        <a href="contact.html">
+                          <i class="fa-solid fa-angles-right"></i>
+                          Hire Me
+                        </a>
+                      </li>
+                      <li>
+                        <a href="blog.html">
+                          <i class="fa-solid fa-angles-right"></i>
+                          Blog
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="footer-links">
+                    <ul>
+                      <li>
+                        <a href="https://button-vault.awaiss.tech" target="_blank" rel="noopener noreferrer">
+                          <i class="fa-solid fa-angles-right"></i>
+                          ButtonVault
+                        </a>
+                      </li>
+                      <li>
+                        <a href="work-details.html">
+                          <i class="fa-solid fa-angles-right"></i>
+                          StreamTube
+                        </a>
+                      </li>
+                      <li>
+                        <a href="https://linked-in-dashboard-omega.vercel.app/" target="_blank"
+                          rel="noopener noreferrer">
+                          <i class="fa-solid fa-angles-right"></i>
+                          LinkDesk
+                        </a>
+                      </li>
+                      <li>
+                        <a href="work-details.html">
+                          <i class="fa-solid fa-angles-right"></i>
+                          n8n & AI Automation
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 fade-anim" data-delay="0.60">
+            <div class="footer-widgets">
+              <h6 class="widgets-title text-white-color text-capitalize">
+                instagram
+              </h6>
+              <div class="instagram">
+                <a href="https://www.instagram.com/virality_shorts_v2/" target="_blank">
+                  <img src="assets/images/instagram/instagram-1.png" alt="instagram-1" class="w-100" />
+                </a>
+                <a href="https://www.instagram.com/virality_shorts_v2/" target="_blank">
+                  <img src="assets/images/instagram/instagram-2.png" alt="instagram-2" class="w-100" />
+                </a>
+                <a href="https://www.instagram.com/virality_shorts_v2/" target="_blank">
+                  <img src="assets/images/instagram/instagram-3.png" alt="instagram-3" class="w-100" />
+                </a>
+                <a href="https://www.instagram.com/virality_shorts_v2/" target="_blank">
+                  <img src="assets/images/instagram/instagram-4.png" alt="instagram-4" class="w-100" />
+                </a>
+                <a href="https://www.instagram.com/virality_shorts_v2/" target="_blank">
+                  <img src="assets/images/instagram/instagram-5.png" alt="instagram-5" class="w-100" />
+                </a>
+                <a href="https://www.instagram.com/virality_shorts_v2/" target="_blank">
+                  <img src="assets/images/instagram/instagram-6.png" alt="instagram-6" class="w-100" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom common bg-color-body">
+      <div class="container">
+        <div class="row gx-4 gy-2">
+          <div class="col-sm-6">
+            <div class="copyright">
+              © Copyrights 2026 -
+              <a href="mailto:m.hassaan.amin.0412@gmail.com" class="text-color-primary">Muhammad Hassaan Amin</a> All
+              rights reserved.
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="social-info">
+              <h6 class="social-title">Follow on:</h6>
+              <svg xmlns="http://www.w3.org/2000/svg" width="5" height="22" viewBox="0 0 5 22" fill="none">
+                <line x1="1.375" y1="2.774e-08" x2="1.375" y2="22" stroke="white" stroke-opacity="0.3"
+                  stroke-width="1.5" />
+                <line x1="4.125" y1="4" x2="4.125" y2="18" stroke="white" stroke-opacity="0.3" />
+              </svg>
+              <ul>
+                <li>
+                  <a href="https://x.com/mha_dreamerz" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-x-twitter"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.facebook.com/profile.php?id=61589547609050" target="_blank"
+                    rel="noopener noreferrer">
+                    <i class="fa-brands fa-facebook-f"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.linkedin.com/in/mha-dreamerz" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= Main Section Wrapper End ================= -->
+  <a href="#" class="scrollToTop scroll-btn"><i class="far fa-arrow-up"></i></a>
+  <!-- ***************** Code End  Here ***************** -->
+  <!--================= All Js File ================= -->
+  <!-- jQuery -->
+  <script src="assets/js/vendor/jquery-3.7.1.min.js"></script>
+
+  <!-- Odometer JS -->
+  <script src="assets/js/vendor/odometer.min.js"></script>
+  <script src="assets/js/vendor/viewport.jquery.js"></script>
+
+  <!-- Bootstrap -->
+  <script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+
+  <!-- jQuery meanMenu -->
+  <script src="assets/js/vendor/jquery.meanmenu.min.js"></script>
+
+  <!-- Swiper slider Plugin -->
+  <script src="assets/js/vendor/swiper-bundle.min.js"></script>
+
+  <!-- magnific-popup Plugin -->
+  <script src="assets/js/vendor/jquery.magnific-popup.min.js"></script>
+
+  <!-- Wow Plugin -->
+  <script src="assets/js/vendor/wow.min.js"></script>
+
+  <!-- Isotope Plugin -->
+  <script src="assets/js/vendor/isotope.pkgd.min.js"></script>
+
+  <!-- Imagesloaded Plugin -->
+  <script src="assets/js/vendor/imagesloaded.pkgd.min.js"></script>
+
+  <!-- GSAP -->
+  <script src="assets/js/vendor/gsap.min.js"></script>
+  <script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/js/vendor/ScrollToPlugin.min.js"></script>
+  <script src="assets/js/vendor/SplitText.min.js"></script>
+
+  <!-- BackToTop JavaScript File -->
+  <!-- <script src="assets/js/vendor/backToTop.js"></script> -->
+
+  <!-- Main JavaScript File -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+<!-- Mirrored from https://html.vecurosoft.com/obry/obry-demo/work-masonry.html by HTTrack Website Copier/3.x [XR&CO], Tue, 22 Sep 2026 15:18:33 GMT -->
+
+</html>
