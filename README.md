@@ -1,11 +1,11 @@
-<div align="center">
+<div align="center" style="display: flex; flex-direction: row; align-items: center; justify-content: space-around">
 
-<img src="assets/me.png" width="100%" alt="Muhammad Hassaan Amin, frontend developer and automation engineer">
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-visit-3b82f6?style=for-the-badge)](https://mhassaanamin0412.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/mha-dreamerz)
 [![Email](https://img.shields.io/badge/Email-say_hello-34d399?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.hassaan.amin.0412@gmail.com)
 
+<img src="assets/me.png" width="10%" alt="Muhammad Hassaan Amin, frontend developer and automation engineer">
 </div>
 
 ## About me
@@ -14,7 +14,7 @@ I’m a frontend developer and n8n automation builder in Gujranwala, Pakistan, s
 
 ## How my automations flow
 
-<img src="assets/readme/workflow.svg" width="100%" alt="Animated workflow: trigger, API or webhook, AI agent, action">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR30GUrwoO-4L-VDCfrdwK1rE-SBPlYDW_KG_r-uu6oZw&s=10" width="100%" alt="Animated workflow: trigger, API or webhook, AI agent, action">
 
 ## Tech stack
 
