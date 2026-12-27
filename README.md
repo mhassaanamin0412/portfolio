@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/readme/header.svg" width="100%" alt="Muhammad Hassaan Amin, frontend developer and automation engineer">
+<img src="assets/me.png" width="100%" alt="Muhammad Hassaan Amin, frontend developer and automation engineer">
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-visit-3b82f6?style=for-the-badge)](https://mhassaanamin0412.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/mha-dreamerz)
