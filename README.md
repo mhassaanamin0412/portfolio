@@ -12,7 +12,7 @@
 
 I’m a frontend developer and n8n automation builder in Gujranwala, Pakistan, studying Computer Information Technology at CTTC. At **CoreCode Industries** (November 2025 – present) I manage website content, build n8n social media automations and work on the React frontend of LinkHub.
 
-## How my automations flow
+## My N8N Automation
 
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR30GUrwoO-4L-VDCfrdwK1rE-SBPlYDW_KG_r-uu6oZw&s=10" width="100%" alt="Animated workflow: trigger, API or webhook, AI agent, action">
 
