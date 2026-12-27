@@ -1,138 +1,57 @@
-# Muhammad Hassaan Amin — Personal Portfolio
+<div align="center">
 
-A modern, responsive personal portfolio for **Muhammad Hassaan Amin**, a frontend developer and AI workflow specialist. The site showcases frontend projects, SaaS products, UI work, n8n automations, services, blog content, and contact information.
+<img src="assets/readme/header.svg" width="100%" alt="Muhammad Hassaan Amin, frontend developer and automation engineer">
 
-**Repository:** [mhassaanamin0412/portfolio](https://github.com/mhassaanamin0412/portfolio)
+[![Portfolio](https://img.shields.io/badge/Live_Portfolio-visit-3b82f6?style=for-the-badge)](https://mhassaanamin0412.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/mha-dreamerz)
+[![Email](https://img.shields.io/badge/Email-say_hello-34d399?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.hassaan.amin.0412@gmail.com)
 
-## Overview
+</div>
 
-This is a static, multi-page portfolio website built with HTML, CSS, JavaScript, Bootstrap, and a collection of browser-ready libraries. It includes animated sections, responsive navigation, portfolio layouts, service pages, blog templates, and masonry-style work showcases.
+## About me
 
-## Pages
+I’m a frontend developer and n8n automation builder in Gujranwala, Pakistan, studying Computer Information Technology at CTTC. At **CoreCode Industries** (November 2025 – present) I manage website content, build n8n social media automations and work on the React frontend of LinkHub.
 
-- `index.html` — Main landing page
-- `about.html` — About, experience, skills, and FAQ
-- `service.html` — Services overview
-- `service-details.html` — Detailed service information
-- `work.html` — Portfolio and project listings
-- `work-masonry.html` — Masonry portfolio layout
-- `work-details.html` — Individual project details
-- `blog.html` — Blog listing
-- `blog-details.html` — Individual article layout
-- `team-details.html` — Team/profile details
-- `contact.html` — Contact and inquiry page
-- `404.html` — Custom not-found page
+## How my automations flow
 
-## Features
+<img src="assets/readme/workflow.svg" width="100%" alt="Animated workflow: trigger, API or webhook, AI agent, action">
 
-- Responsive desktop and mobile layouts
-- Sticky navigation and mobile menu
-- GSAP and ScrollTrigger animations
-- Swiper-powered sliders and carousels
-- Isotope portfolio filtering and masonry support
-- Magnific Popup for media overlays
-- WOW-based reveal animations
-- Odometer counters
-- Preloader and scroll-to-top interactions
-- SEO meta information and favicon support
+## Tech stack
 
-## Technologies
+![HTML5](https://img.shields.io/badge/HTML5-e34f26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572b6)
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232a?logo=react)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06b6d4?logo=tailwindcss&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-ea4b71?logo=n8n&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479a1?logo=mysql&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-f24e1e?logo=figma&logoColor=white)
 
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
-- jQuery
-- GSAP
-- ScrollTrigger
-- Swiper
-- Isotope
-- Magnific Popup
-- Odometer
-- WOW.js
+**Basic, still learning:** Node.js, Laravel (PHP), Git
 
-## Project Structure
+## Featured projects
 
-```text
-.
-├── assets/
-│   ├── css/          # Main and plugin stylesheets
-│   ├── images/       # Portfolio and page images
-│   ├── js/           # Custom scripts and vendor libraries
-│   ├── plugins/      # Third-party CSS plugins
-│   └── webfonts/     # Icon fonts
-├── index.html
-├── about.html
-├── service.html
-├── work.html
-├── blog.html
-├── contact.html
-└── README.md
-```
+| Project | What it does | Status |
+|---|---|---|
+| [**ButtonVault**](https://mhassaanamin0412.github.io/button-vault) | 50+ buttons in 10 categories, live customization, code export, AI assistant | ✅ Live |
+| **LinkHub** (working title) | LinkedIn management platform; post scheduling works | In progress |
+| **Institute Management System** | Team final-year project; I did much of the MySQL design | Academic |
 
-## Getting Started
+## About this repository
 
-No build process or dependency installation is required.
+<details>
+<summary><b>Pages and libraries in this portfolio site</b></summary>
 
-### Run locally
+<br>
 
-1. Clone the repository:
+A static, multi-page site built with HTML, CSS, JavaScript and Bootstrap, using GSAP, ScrollTrigger, Swiper, Isotope, Magnific Popup, WOW and Odometer.
 
-   ```bash
-   git clone https://github.com/mhassaanamin0412/portfolio.git
-   ```
+Main pages: home, about, services, work, blog and contact.
 
-2. Open the project directory:
+</details>
 
-   ```bash
-   cd portfolio
-   ```
+<div align="center">
 
-3. Open `index.html` directly in a browser, or start a local server:
+**Available for remote part-time or hourly work, 20–30 hours per week.**
 
-   ```bash
-   # Windows PowerShell
-   python -m http.server 8000
-   ```
-
-4. Visit `http://localhost:8000`.
-
-## Customization
-
-- Edit page content in the relevant `.html` files.
-- Update the main styles in `assets/css/style.css`.
-- Update plugin styles in `assets/css/plugins.css`.
-- Change interactive behavior in `assets/js/main.js`.
-- Replace images inside `assets/images/` while preserving the existing filenames or updating the referenced paths.
-- Update page titles, descriptions, keywords, favicon, and contact details in the HTML `<head>` and footer sections.
-
-## Deployment
-
-The project can be deployed on any static hosting provider, including:
-
-- GitHub Pages
-- Netlify
-- Vercel
-- Cloudflare Pages
-- Any standard web server
-
-Upload the repository contents to the hosting provider. The entry point should be `index.html`.
-
-## Browser Support
-
-Designed for modern browsers, including current versions of Chrome, Edge, Firefox, and Safari.
-
-## Contributing
-
-Contributions and improvements are welcome:
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Make and test your changes.
-4. Open a pull request with a clear description.
-
-## Author
-
-**Muhammad Hassaan Amin**
-
-Frontend Developer & AI Workflow Specialist
+</div>
